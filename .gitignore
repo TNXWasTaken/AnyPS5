@@ -49,6 +49,7 @@ vcpkg_installed/
 Testing/
 tests/sdf/
 .cache/
+3rdparty/
 
 sqlce_wasm.js
 sqlce_wasm.wasm
